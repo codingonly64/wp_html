@@ -1,0 +1,22 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+body {
+    background-color: burlywood;
+    padding-left: 10px;
+}
+.fonts {
+    width: 100%;
+    font-size: 24px;
+    font-weight: 600;
+    padding-bottom: 40px;
+    color:rebeccapurple;
+}
+
+.para {
+    padding-left: 40px;
+    font-size: 18px;
+}
