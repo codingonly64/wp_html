@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h2 style="text-align: right; padding-right: 20px; padding-bottom: 10px; padding-top: 10px;">Registeration Form</h2>
+    <hr>
+    <form action="success.html"  style="width: 100%;">
+        <div class="p1">
+
+            <div class="inp">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name">
+            </div>
+            <div class="inp">
+                <label for="email">Email</label>
+                <input type="text" name="email" id="email">
+            </div>
+        </div>
+        <div class="p1">
+            <div class="inp">
+                <label for="phone">Phone Number</label>
+                <input type="tel" name="phone" id="phone">
+            </div>
+        </div>
+        <div class="p1 " style="flex-direction: column;">
+            <h4 >Gender</h4>
+            <div class="p2">
+                <div class="inpf">
+                    <input type="radio" name="gender" id="male">
+                    <label for="male">Male</label>
+                </div>
+                <div class="inpf">
+                    <input type="radio" name="gender" id="female">
+                    <label for="female">Female</label>
+                </div>
+            </div>
+        </div>
+        <div class="p1 " style="flex-direction: column;">
+
+            <h4>Hobbies</h4>
+            <div class="p2">
+                <div class="inpf">
+                    <input type="checkbox" name="hobbies" id="hob1">
+                    <label for="hob1">Games</label>
+                </div>
+                <div class="inpf">
+                    <input type="checkbox" name="hobbies" id="hob2">
+                        <label for="hob2">Reading</label>
+                </div>
+                <div class="inpf">
+                    <input type="checkbox" name="hobbies" id="hob3">
+                    <label for="hob3">Singing</label>
+                </div>
+            </div>
+        </div>
+    <h4>Nationality</h4>
+    <div class="inp" style="width: 200px;">
+        <select name="nationality" id="nationality">
+            <option value="India">India</option>
+            <option value="UK">UK</option>
+            <option value="Japan">Japan</option>
+        </select>
+    </div>
+    <div class="btn-group p1"></div>
+    <button type="reset">reset</button>
+    <button type="submit">submit</button>
+</form>
+</body>
+<style>
+    .inp {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        width: 100%;
+    }
+    .p1 {
+        display: flex;
+
+    }
+    .p2 {
+       display: flex;
+    }
+    .inpf{
+        padding: 10px;
+    }
+    .btn-group {
+        margin-top: 30px;
+        margin-left: 20px;
+    }
+    button {
+        margin-left: 20px;
+    }
+</style>
+</html>

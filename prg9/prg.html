@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Color Change</title>
+<style>
+button {
+display: block;
+margin: 20% auto;
+width: 150px;
+height: 40px;
+cursor: pointer;
+font-family: sans-serif;
+font-size: 16px;
+background-color: lightgray;
+border: none;
+border-radius: 8px;
+box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+button:hover {
+background-color: #ddd;
+}
+</style>
+</head>
+
+<body>
+<center>
+
+<h1>Background Color Change</h1>
+<button id="btn1" onclick="changeColor()">Change Color</button>
+</center>
+
+<script>
+function changeColor() {
+// Generate a random 6-digit hex color
+let bgcolor = '#' + Math.floor(Math.random() *
+16777215).toString(16).padStart(6, '0');
+document.body.style.backgroundColor = bgcolor;
+}
+</script>
+</body>
+</html>

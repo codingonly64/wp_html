@@ -1,0 +1,137 @@
+<html>
+<head>
+<title>Form</title>
+
+<script type="text/javascript">
+function validate_form() {
+    var name = document.form.name.value;
+    var email = document.form.email.value;
+    var mobile = document.form.mobile.value;
+    var user = document.form.user.value;
+    var password = document.form.password.value;
+    var address = document.form.address.value;
+    var gender = document.form.gender.value;
+
+    // Regex patterns
+    var re = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*])[A-Za-z\d!@#$%^&*]{8,}$/; // strong password
+    var ren = /[0-9!@#$%^&*]/; // invalid name check
+    var emailPattern = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/; // valid email pattern
+    var mobilePattern = /^\d{10}$/; // 10-digit mobile number
+    
+    // Name validation
+    if (name == "") {
+        alert("Enter name");
+        document.form.name.focus();
+        return false;
+    } else if (ren.test(name)) {
+        alert("Enter valid name (no numbers or special characters)");
+        document.form.name.focus();
+        return false;
+    }
+
+    // Email validation
+    if (email == "") {
+        alert("Enter email");
+        document.form.email.focus();
+        return false;
+    } else if (!emailPattern.test(email)) {
+        alert("Enter a valid email address");
+        document.form.email.focus();
+        return false;
+    }
+
+    // Mobile validation
+    if (mobile == "") {
+        alert("Enter mobile number");
+        document.form.mobile.focus();
+        return false;
+    } else if (!mobilePattern.test(mobile)) {
+        alert("Enter a valid 10-digit mobile number");
+        document.form.mobile.focus();
+        return false;
+    }
+
+    // Username validation
+    if (user == "") {
+        alert("Enter username");
+        document.form.user.focus();
+        return false;
+    }
+
+    // Password validation
+    if (password == "" || !re.test(password)) {
+        alert("Enter minimum 8 characters including:\n" +
+              "• at least one lowercase letter\n" +
+              "• one uppercase letter\n" +
+              "• one digit\n" +
+              "• one special character");
+        document.form.password.focus();
+        return false;
+    }
+
+    // Address validation
+    if (address == "") {
+        alert("Enter your address");
+        document.form.address.focus();
+        return false;
+    }
+
+    // Gender validation
+    if (gender == "") {
+        alert("Please select gender");
+        return false;
+    }
+
+    alert("Form submitted successfully!");
+    return true;
+}
+</script>
+</head>
+
+<body bgcolor="yellowgreen">
+<h1 align="center">FORM VALIDATION</h1>
+
+<center>
+<form name="form" action="" method="POST" onsubmit="return validate_form()">
+<table cellpadding="8" border="0">
+<tr>
+<td>Name</td>
+<td><input type="text" name="name"></td>
+</tr>
+<tr>
+<td>Email</td>
+<td><input type="email" name="email"></td>
+</tr>
+<tr>
+<td>Mobile number</td>
+<td><input type="tel" name="mobile"></td>
+</tr>
+<tr>
+<td>Username</td>
+<td><input type="text" name="user"></td>
+</tr>
+<tr>
+<td>Password</td>
+<td><input type="password" name="password"></td>
+</tr>
+<tr>
+<td>Address</td>
+<td><input type="text" name="address"></td>
+</tr>
+<tr>
+<td>Gender</td>
+<td>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+</td>
+</tr>
+<tr>
+<td><input type="reset" value="Reset"></td>
+<td><input type="submit" value="Submit"></td>
+</tr>
+</table>
+</form>
+</center>
+
+</body>
+</html>
